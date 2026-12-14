@@ -1,0 +1,42 @@
+_notes() {
+  cat <<'EOF'
+==> MultiLink Server
+  Open "MultiLink Server" from the app launcher, then open the
+  MultiLink: Remote Keyboard app on your phone (same Wi-Fi network).
+
+  If ufw is on, it blocks the phone by default. Allow the app for your
+  network, for example:
+    sudo ufw allow from 192.168.1.0/24 to any app MultiLink
+
+  Replace 192.168.1.0/24 with your own subnet. Find it with:
+    ip -brief addr
+
+  If ufw does not know the app name, allow the two ports the app uses:
+  8333/udp carries the keyboard and trackpad data. 5353/udp is how the
+  phone finds this PC in its list (mDNS):
+    sudo ufw allow from 192.168.1.0/24 to any port 8333 proto udp
+    sudo ufw allow from 192.168.1.0/24 to any port 5353 proto udp
+
+  Check the rules with:
+    sudo ufw status
+
+  If the phone still does not connect, look for blocked packets from
+  the phone (see the SRC address in the log):
+    sudo journalctl -k | grep 'UFW BLOCK'
+
+  Running MultiLink on more than one PC? Give each PC its own hostname
+  (sudo hostnamectl set-hostname omarchy-2), or the phone mixes them up.
+  To change only the name the phone shows:
+    mkdir -p ~/.config/multilink-server
+    echo "Office PC" > ~/.config/multilink-server/name
+EOF
+}
+
+post_install() {
+  modprobe uinput 2>/dev/null || true
+  _notes
+}
+
+post_upgrade() {
+  modprobe uinput 2>/dev/null || true
+}

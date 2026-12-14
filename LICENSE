@@ -1,0 +1,11 @@
+MultiLink Server
+Copyright (c) 2026 iNo Software (xumingxun, xmxkkk@163.com)
+
+MultiLink Server is proprietary software by iNo Software. The official builds
+are published at https://github.com/xuwuwei/keyboard-help/releases.
+
+This package ships a rebuild of the Linux version that adds a uinput virtual
+keyboard and trackpad. The developer granted permission to distribute it by
+email in December 2026:
+
+  "If the Arch Linux version you make runs well, you can do whatever you want."

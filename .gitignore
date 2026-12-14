@@ -1,0 +1,15 @@
+# Build output
+pkg/
+src/
+*.pkg.tar.zst
+*.pkg.tar.xz
+*.pkg.tar.gz
+*.pkg.tar.bz2
+
+# The server binary is a release asset, not a git file
+MultiLinkServer
+
+# Editor and OS files
+*~
+*.swp
+.DS_Store

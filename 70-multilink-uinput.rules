@@ -1,0 +1,2 @@
+# Let the logged-in desktop user create MultiLink's virtual keyboard and trackpad.
+KERNEL=="uinput", SUBSYSTEM=="misc", TAG+="uaccess", OPTIONS+="static_node=uinput"

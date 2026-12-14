@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=MultiLink Server
+GenericName=Remote Keyboard & Trackpad
+Comment=Turn your phone into a wireless keyboard and trackpad for this PC
+Exec=multilink-server
+Icon=multilink-server
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=keyboard;trackpad;remote;phone;wireless;multilink;
+StartupWMClass=MultiLinkServer

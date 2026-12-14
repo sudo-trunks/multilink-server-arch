@@ -1,0 +1,4 @@
+[MultiLink]
+title=MultiLink Server
+description=Phone keyboard and trackpad for MultiLink: Remote Keyboard
+ports=8333/udp|5353/udp
