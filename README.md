@@ -2,7 +2,7 @@
 
 Arch Linux package for **MultiLink Server**, the desktop part of the
 [MultiLink: Remote Keyboard](https://xuwuwei.github.io/keyboard-help/) phone app
-for iOS and Android. It turns your phone into a wireless keyboard and trackpad
+for iOS. It turns your phone into a wireless keyboard and trackpad
 for your PC.
 
 The official Linux build cannot inject input. This package ships a rebuild that
