@@ -17,6 +17,9 @@ such as Hyprland, Sway and GNOME, and on X11.
 
 ### From the AUR
 
+> **Note:** The AUR name is reserved. The upload waits for AUR new-account
+> registration to reopen. Until then, build from this repository.
+
 ```bash
 yay -S multilink-server-bin
 ```
